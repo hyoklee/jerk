@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.zip
+*.h5
+*.mp4
+/dvcache/
+/unz/

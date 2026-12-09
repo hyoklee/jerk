@@ -1,0 +1,41 @@
+# OMNI
+name: mm_cleanjerk
+tags: sports-biomechanics,weightlifting,imu,wearable,phase-annotation,hdf5,zenodo
+
+# Samarasekera et al., "MM-CleanJerk: A Synchronized Multimodal Wearable-IMU and
+# Dual-View Video Dataset of Olympic Clean and Jerk Lifting with Phase
+# Annotations", arXiv:2611.41034 (2026) -- doc/jerk.pdf.
+# Data: Zenodo record 24676946 (doi:10.5281/zenodo.24676946), v1, CC-BY-4.0:
+#   Dataset.zip (162.6 MB: 5 CSV tables, code/, 54 sets/set_XXXX.h5),
+#   Videos.zip (7.9 GB, 56 MP4s for 28 sets), README.md, checksums.sha256.
+#
+# Run with `clio-cae omni/mm_cleanjerk.omni.yaml` against a clio-core runtime
+# built with CAE http(s) sources and HDF5 (bench/jerk/clio_env.sh).
+# The CAE http source stages a web zip like a one-file Dataverse dataset: the
+# selected members are range-read out of Dataset.zip on Zenodo (nothing is
+# downloaded whole), the CSV/code members are stored as bytes, and every
+# set_XXXX.h5 member goes through the HDF5 assimilator (one tag per dataset,
+# attributes as JSON).
+#
+# Key-finding coverage (doc/jerk_key_findings.md):
+#   sets_summary.csv, participant_summary.csv  -> 54 sets, 19 athletes, 246 lifts,
+#                                                 3/5 lifts per set, loads, 28 video sets
+#   phase_markers_summary.csv                  -> 2,952 markers, Table 6 SD statistics
+#   sets/*.h5 imu_data/{accel,gyro,time_s}     -> 8,424-channel completeness,
+#                                                 100 Hz, sensor ranges
+#   sets/*.h5 phase_markers/annotators/*       -> SD recomputed from raw annotations
+# Videos.zip is not ingested: the synchronisation claims (r 0.14 -> 0.79,
+# 31.2 ms residual lag) need YOLO keypoints from the videos.
+transfers:
+  - src: "https://zenodo.org/records/24676946/files/Dataset.zip"
+    dst: "iowarp::jerk"
+    format: "hdf5"
+    dataset_filter:
+      include_patterns:
+        - "Dataset.zip/*.csv"
+        - "Dataset.zip/code/*"
+        - "Dataset.zip/sets/*.h5"
+        - "hdf5:*"
+  - src: "https://zenodo.org/records/24676946/files/README.md"
+    dst: "iowarp::jerk_readme"
+    format: "binary"

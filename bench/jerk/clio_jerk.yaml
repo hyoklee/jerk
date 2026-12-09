@@ -1,0 +1,31 @@
+# Private clio-core runtime for MM-CleanJerk (port 9813, apart from the CLIO
+# agent's 9413 and other benchmarks). RAM tier only: the decoded IMU tensors
+# of all 54 sets are ~260 MB.
+networking:
+  port: 9813
+runtime:
+  num_threads: 16
+  queue_depth: 4096
+compose:
+  - mod_name: clio_bdev
+    pool_name: "ram::jerk_default_bdev"
+    pool_query: local
+    pool_id: "301.0"
+    bdev_type: ram
+    capacity: "4g"
+  - mod_name: clio_cae_core
+    pool_name: cae_main
+    pool_query: local
+    pool_id: "400.0"
+    next_pool_id: "512.0"
+  - mod_name: clio_cte_core
+    pool_name: cte_main
+    pool_query: local
+    pool_id: "512.0"
+    storage:
+      - path: "ram::jerk_cte_ram"
+        bdev_type: "ram"
+        capacity_limit: "8g"
+        score: 1.0
+    dpe:
+      dpe_type: "max_bw"
