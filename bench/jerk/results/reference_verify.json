@@ -1,0 +1,144 @@
+{
+ "n_sets": 54,
+ "n_participants_csv": 19,
+ "n_participants_in_sets": 19,
+ "lifts_total": 246,
+ "lifts_per_set": {
+  "5": 42,
+  "3": 12
+ },
+ "video_sets": 28,
+ "loads": {
+  "20.0": 42,
+  "30.0": 7,
+  "40.0": 5
+ },
+ "n_devices": 26,
+ "marker_rows": 2952,
+ "lifts_in_markers": 246,
+ "n_annotators_counts": {
+  "3": 2952
+ },
+ "lift_count_mismatch": {
+  "set_0001": {
+   "markers": 4,
+   "sets_summary": 5
+  },
+  "set_0003": {
+   "markers": 6,
+   "sets_summary": 5
+  }
+ },
+ "sd_ms_overall": {
+  "median": 69.4,
+  "p95": 200.9,
+  "max": 266.7
+ },
+ "sd_ms_by_marker": {
+  "clean": {
+   "median": 69.4,
+   "p95": 153.7,
+   "max": 189.5,
+   "n": 246
+  },
+  "descend": {
+   "median": 69.4,
+   "p95": 183.6,
+   "max": 214.3,
+   "n": 246
+  },
+  "end": {
+   "median": 66.7,
+   "p95": 171.1,
+   "max": 234.1,
+   "n": 246
+  },
+  "first_pull": {
+   "median": 50.9,
+   "p95": 170.2,
+   "max": 250.2,
+   "n": 246
+  },
+  "intermediate_rest": {
+   "median": 98.1,
+   "p95": 214.3,
+   "max": 251.7,
+   "n": 246
+  },
+  "jerk_recovery": {
+   "median": 83.9,
+   "p95": 207.0,
+   "max": 250.2,
+   "n": 246
+  },
+  "jerk_split": {
+   "median": 66.7,
+   "p95": 192.4,
+   "max": 236.5,
+   "n": 246
+  },
+  "overhead_hold": {
+   "median": 107.2,
+   "p95": 232.3,
+   "max": 266.7,
+   "n": 246
+  },
+  "post_rest": {
+   "median": 117.1,
+   "p95": 216.9,
+   "max": 250.2,
+   "n": 246
+  },
+  "second_pull": {
+   "median": 50.9,
+   "p95": 101.4,
+   "max": 183.6,
+   "n": 246
+  },
+  "setup": {
+   "median": 83.9,
+   "p95": 194.6,
+   "max": 240.4,
+   "n": 246
+  },
+  "start": {
+   "median": 69.4,
+   "p95": 216.2,
+   "max": 250.2,
+   "n": 246
+  }
+ },
+ "channels": {
+  "complete": 8094,
+  "partial": 168,
+  "missing": 162,
+  "total": 8424,
+  "pct": {
+   "complete": 96.1,
+   "partial": 2.0,
+   "missing": 1.9
+  }
+ },
+ "sets_with_missing_channels": 13,
+ "imu_samples_mismatch": [],
+ "fs_not_100hz": [],
+ "accel_abs_max": 78.45,
+ "gyro_abs_max": 999.0,
+ "sd_recomputed_from_annotators": {
+  "n": 2952,
+  "median": 69.4,
+  "p95": 200.9,
+  "max": 266.7,
+  "mismatch_vs_csv": 0
+ },
+ "marker_order_violations": 0,
+ "lift_duration_s": {
+  "median": 17.68,
+  "min": 8.27,
+  "max": 28.43
+ },
+ "timings": {
+  "csv_s": 0.3,
+  "total_s": 8.176
+ }
+}
