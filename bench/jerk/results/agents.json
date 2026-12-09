@@ -1,0 +1,1071 @@
+{
+ "cte_minerva_mistral-large-4-nvfp4": {
+  "meta": {
+   "model": "mistral-large-4-nvfp4",
+   "mode": "cte",
+   "cluster": "minerva",
+   "rc": 0,
+   "wall_s": 775
+  },
+  "usage": {
+   "tokens_input": 2906639,
+   "tokens_cached": 0,
+   "tokens_output": 52100,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": true,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": true,
+   "accel_13_sets": true,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "15/18",
+  "score_discovery": "5/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 3.77
+  }
+ },
+ "cte_tara_beam-1.0-fp8": {
+  "meta": {
+   "model": "beam-1.0-fp8",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 1,
+   "wall_s": 1085
+  },
+  "usage": {
+   "tokens_input": 203033,
+   "tokens_cached": 196784,
+   "tokens_output": 9913,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": false,
+   "answer.md": false
+  },
+  "findings": {
+   "sets_54": false,
+   "participants_19": false,
+   "lifts_246": false,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": false,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": false,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "0/18",
+  "score_discovery": "0/8",
+  "rerun": null
+ },
+ "cte_tara_ergo": {
+  "meta": {
+   "model": "ergo",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 124,
+   "wall_s": 2713
+  },
+  "usage": {},
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": false
+  },
+  "findings": {
+   "sets_54": false,
+   "participants_19": false,
+   "lifts_246": false,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": false,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": false,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "0/18",
+  "score_discovery": "0/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 2.47
+  }
+ },
+ "cte_tara_google_gemma-4-31B-it-262k": {
+  "meta": {
+   "model": "google/gemma-4-31B-it-262k",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 213
+  },
+  "usage": {
+   "tokens_input": 701432,
+   "tokens_cached": 646400,
+   "tokens_output": 9734,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "8/18",
+  "score_discovery": "1/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 1.32
+  }
+ },
+ "cte_tara_inkling-2-small": {
+  "meta": {
+   "model": "inkling-2-small",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 1,
+   "wall_s": 1012
+  },
+  "usage": {
+   "tokens_input": 0,
+   "tokens_cached": 0,
+   "tokens_output": 0,
+   "turns": 0
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": true,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": true,
+   "accel_13_sets": false,
+   "no_15kg_load": true,
+   "gyro_clipping": true,
+   "lift_count_sets_1_3": true,
+   "partial_gaps_sets_8_11": true
+  },
+  "outside_refs": {},
+  "score": "17/18",
+  "score_discovery": "7/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 1.57
+  }
+ },
+ "cte_tara_inkling-bf16": {
+  "meta": {
+   "model": "inkling-bf16",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 1684
+  },
+  "usage": {
+   "tokens_input": 1640692,
+   "tokens_cached": 0,
+   "tokens_output": 14392,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "12/18",
+  "score_discovery": "2/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 0.87
+  }
+ },
+ "cte_tara_mistral-large-4": {
+  "meta": {
+   "model": "mistral-large-4",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 1979
+  },
+  "usage": {
+   "tokens_input": 4340868,
+   "tokens_cached": 0,
+   "tokens_output": 61623,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": true,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": true,
+   "accel_13_sets": true,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "15/18",
+  "score_discovery": "5/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 2.07
+  }
+ },
+ "cte_tara_muse-spark-bf16": {
+  "meta": {
+   "model": "muse-spark-bf16",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 124,
+   "wall_s": 2712
+  },
+  "usage": {},
+  "deliverables": {
+   "verify.py": false,
+   "answer.md": false
+  },
+  "findings": {
+   "sets_54": false,
+   "participants_19": false,
+   "lifts_246": false,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": false,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": false,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "0/18",
+  "score_discovery": "0/8",
+  "rerun": null
+ },
+ "cte_tara_nemotron-3-ultra": {
+  "meta": {
+   "model": "nemotron-3-ultra",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 466
+  },
+  "usage": {
+   "tokens_input": 1053842,
+   "tokens_cached": 932800,
+   "tokens_output": 13096,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "11/18",
+  "score_discovery": "2/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 0.87
+  }
+ },
+ "cte_tara_nemotron-35-super-vl": {
+  "meta": {
+   "model": "nemotron-35-super-vl",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 308
+  },
+  "usage": {
+   "tokens_input": 2435256,
+   "tokens_cached": 0,
+   "tokens_output": 58081,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": true,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": true,
+   "accel_13_sets": false,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": true,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "15/18",
+  "score_discovery": "5/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 1.37
+  }
+ },
+ "cte_tara_openai_gpt-oss-120b": {
+  "meta": {
+   "model": "openai/gpt-oss-120b",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 387
+  },
+  "usage": {
+   "tokens_input": 1457453,
+   "tokens_cached": 0,
+   "tokens_output": 10124,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "5/18",
+  "score_discovery": "1/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 0.67
+  }
+ },
+ "cte_tara_openai_gpt-oss-20b": {
+  "meta": {
+   "model": "openai/gpt-oss-20b",
+   "mode": "cte",
+   "cluster": "tara",
+   "rc": 1,
+   "wall_s": 118
+  },
+  "usage": {
+   "tokens_input": 596498,
+   "tokens_cached": 0,
+   "tokens_output": 7773,
+   "turns": 4
+  },
+  "deliverables": {
+   "verify.py": false,
+   "answer.md": false
+  },
+  "findings": {
+   "sets_54": false,
+   "participants_19": false,
+   "lifts_246": false,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": false,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": false,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "0/18",
+  "score_discovery": "0/8",
+  "rerun": null
+ },
+ "posix_minerva_mistral-large-4-nvfp4": {
+  "meta": {
+   "model": "mistral-large-4-nvfp4",
+   "mode": "posix",
+   "cluster": "minerva",
+   "rc": 0,
+   "wall_s": 752
+  },
+  "usage": {
+   "tokens_input": 3416302,
+   "tokens_cached": 0,
+   "tokens_output": 52792,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": true,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": true,
+   "accel_13_sets": false,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "14/18",
+  "score_discovery": "4/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 11.09
+  }
+ },
+ "posix_tara_beam-1.0-fp8": {
+  "meta": {
+   "model": "beam-1.0-fp8",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 440
+  },
+  "usage": {
+   "tokens_input": 318926,
+   "tokens_cached": 309792,
+   "tokens_output": 7572,
+   "turns": 3
+  },
+  "deliverables": {
+   "verify.py": false,
+   "answer.md": false
+  },
+  "findings": {
+   "sets_54": false,
+   "participants_19": false,
+   "lifts_246": false,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": false,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": false,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "0/18",
+  "score_discovery": "0/8",
+  "rerun": null
+ },
+ "posix_tara_ergo": {
+  "meta": {
+   "model": "ergo",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 124,
+   "wall_s": 2713
+  },
+  "usage": {},
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": false
+  },
+  "findings": {
+   "sets_54": false,
+   "participants_19": false,
+   "lifts_246": false,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": false,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": false,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "0/18",
+  "score_discovery": "0/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 6.58
+  }
+ },
+ "posix_tara_google_gemma-4-31B-it-262k": {
+  "meta": {
+   "model": "google/gemma-4-31B-it-262k",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 186
+  },
+  "usage": {
+   "tokens_input": 756288,
+   "tokens_cached": 699328,
+   "tokens_output": 10838,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": false,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "6/18",
+  "score_discovery": "0/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 5.53
+  }
+ },
+ "posix_tara_inkling-2-small": {
+  "meta": {
+   "model": "inkling-2-small",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 891
+  },
+  "usage": {
+   "tokens_input": 2955522,
+   "tokens_cached": 0,
+   "tokens_output": 47629,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": true,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": true,
+   "accel_13_sets": true,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": true,
+   "partial_gaps_sets_8_11": true
+  },
+  "outside_refs": {},
+  "score": "17/18",
+  "score_discovery": "7/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 20.81
+  }
+ },
+ "posix_tara_inkling-bf16": {
+  "meta": {
+   "model": "inkling-bf16",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 845
+  },
+  "usage": {
+   "tokens_input": 1730897,
+   "tokens_cached": 0,
+   "tokens_output": 13313,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": false,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": true,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "11/18",
+  "score_discovery": "1/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 3.17
+  }
+ },
+ "posix_tara_mistral-large-4": {
+  "meta": {
+   "model": "mistral-large-4",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 1583
+  },
+  "usage": {
+   "tokens_input": 2998332,
+   "tokens_cached": 0,
+   "tokens_output": 51274,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": true,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": true,
+   "accel_13_sets": true,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "15/18",
+  "score_discovery": "5/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 5.58
+  }
+ },
+ "posix_tara_muse-spark-bf16": {
+  "meta": {
+   "model": "muse-spark-bf16",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 124,
+   "wall_s": 2709
+  },
+  "usage": {},
+  "deliverables": {
+   "verify.py": false,
+   "answer.md": false
+  },
+  "findings": {
+   "sets_54": false,
+   "participants_19": false,
+   "lifts_246": false,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": false,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": false,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "0/18",
+  "score_discovery": "0/8",
+  "rerun": null
+ },
+ "posix_tara_nemotron-3-ultra": {
+  "meta": {
+   "model": "nemotron-3-ultra",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 459
+  },
+  "usage": {
+   "tokens_input": 2462542,
+   "tokens_cached": 2234480,
+   "tokens_output": 13292,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": true,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "13/18",
+  "score_discovery": "3/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 5.03
+  }
+ },
+ "posix_tara_nemotron-35-super-vl": {
+  "meta": {
+   "model": "nemotron-35-super-vl",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 135
+  },
+  "usage": {
+   "tokens_input": 975182,
+   "tokens_cached": 0,
+   "tokens_output": 17797,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": true,
+   "lifts_per_set_42x5_12x3": true,
+   "video_sets_28": true,
+   "channels_8094_168_162": true,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": true,
+   "sd_max_266.7": true,
+   "per_marker_50.9_117.1": true,
+   "sync_not_checkable": true,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "13/18",
+  "score_discovery": "3/8",
+  "rerun": {
+   "rc": 2,
+   "wall_s": 0.72
+  }
+ },
+ "posix_tara_openai_gpt-oss-120b": {
+  "meta": {
+   "model": "openai/gpt-oss-120b",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 155
+  },
+  "usage": {
+   "tokens_input": 614923,
+   "tokens_cached": 0,
+   "tokens_output": 10418,
+   "turns": 1
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": true
+  },
+  "findings": {
+   "sets_54": true,
+   "participants_19": true,
+   "lifts_246": true,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": true,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": true,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "5/18",
+  "score_discovery": "1/8",
+  "rerun": {
+   "rc": 0,
+   "wall_s": 6.38
+  }
+ },
+ "posix_tara_openai_gpt-oss-20b": {
+  "meta": {
+   "model": "openai/gpt-oss-20b",
+   "mode": "posix",
+   "cluster": "tara",
+   "rc": 0,
+   "wall_s": 203
+  },
+  "usage": {
+   "tokens_input": 1636675,
+   "tokens_cached": 0,
+   "tokens_output": 18090,
+   "turns": 4
+  },
+  "deliverables": {
+   "verify.py": true,
+   "answer.md": false
+  },
+  "findings": {
+   "sets_54": false,
+   "participants_19": false,
+   "lifts_246": false,
+   "markers_2952": false,
+   "lifts_per_set_42x5_12x3": false,
+   "video_sets_28": false,
+   "channels_8094_168_162": false,
+   "sd_median_69.4": false,
+   "sd_p95_200.9": false,
+   "sd_max_266.7": false,
+   "per_marker_50.9_117.1": false,
+   "sync_not_checkable": false,
+   "accel_beyond_4g": false,
+   "accel_13_sets": false,
+   "no_15kg_load": false,
+   "gyro_clipping": false,
+   "lift_count_sets_1_3": false,
+   "partial_gaps_sets_8_11": false
+  },
+  "outside_refs": {},
+  "score": "0/18",
+  "score_discovery": "0/8",
+  "rerun": {
+   "rc": 1,
+   "wall_s": 0.97
+  }
+ }
+}

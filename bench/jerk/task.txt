@@ -1,0 +1,12 @@
+Task: identify the key findings the paper reports about its data, run experiments on
+the data, and verify each finding that the data can check (for example the numbers of
+sets, participants, lifts and phase markers, the channel completeness statistics, the
+inter-annotator agreement statistics overall and per phase marker, the sensor
+configuration, and the barbell loads). Report any inconsistency you find between the
+paper and the data, or inside the data itself.
+
+Deliverables, in this directory:
+1. verify.py - the script that computes every number you report from the data.
+2. answer.md - a table of findings: what the paper states, what you computed from the
+   data, and a verdict (reproduced / not reproduced / not checkable from the data),
+   followed by the inconsistencies found and how long reading the data took.
